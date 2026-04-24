@@ -1,0 +1,3 @@
+ALTER TABLE story_nodes
+ADD COLUMN is_milestone BOOLEAN NOT NULL DEFAULT FALSE,
+ADD COLUMN requirements JSONB DEFAULT '{}';

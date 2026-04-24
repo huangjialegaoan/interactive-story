@@ -1,0 +1,36 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:dev.to)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(go mod:*)",
+      "Bash(go build:*)",
+      "Bash(npm install:*)",
+      "Bash(npx vue-tsc:*)",
+      "Bash(npx vite:*)",
+      "Bash(npx --no-install vue-tsc --noEmit)",
+      "Bash(node_modules/.bin/vue-tsc --noEmit)",
+      "Bash(/Users/sxusky/claude-code/interactive-story-app-v2/frontend/node_modules/.bin/vue-tsc:*)",
+      "Bash(node_modules/.bin/vite build:*)",
+      "Bash(/Users/sxusky/claude-code/interactive-story-app-v2/frontend/node_modules/.bin/vite build:*)",
+      "Bash(go get:*)",
+      "Bash(GOTOOLCHAIN=local go build:*)",
+      "Bash(GOTOOLCHAIN=local go get:*)",
+      "Bash(GOTOOLCHAIN=local GOFLAGS=-mod=mod go get golang.org/x/sys@v0.28.0 golang.org/x/crypto@v0.31.0 golang.org/x/net@v0.33.0 golang.org/x/text@v0.21.0)",
+      "Bash(GOTOOLCHAIN=local GOFLAGS=-mod=mod go mod:*)",
+      "Bash(docker-compose up:*)",
+      "Bash(curl -s --max-time 10 https://registry-1.docker.io/v2/)",
+      "Bash(curl -4 -s --max-time 10 https://registry-1.docker.io/v2/)",
+      "Bash(docker pull:*)",
+      "Bash(docker-compose down:*)",
+      "Bash(curl:*)",
+      "Bash(jq --version)",
+      "Bash(bash:*)",
+      "Bash(docker exec interactive-story-app-v2-mysql-1:*)",
+      "Bash(docker exec:*)",
+      "Bash(xxd)"
+    ]
+  }
+}
